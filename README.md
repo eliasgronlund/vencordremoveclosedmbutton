@@ -1,1 +1,1 @@
-Add this to your vencord QuickCSS in Settings -> Vencord ->  Edit QuickCSS
+Add the contents of the css file to your vencord QuickCSS in Settings -> Vencord ->  Edit QuickCSS
